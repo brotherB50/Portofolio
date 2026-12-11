@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio de Badis Dadoush, estudiante de DAM en Valencia. Proyectos de desarrollo móvil y videojuegos.">
+  <meta name="theme-color" content="#0c0b10">
+  <title>Badis Dadoush · Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Navegación principal">
+      <a class="brand" href="#inicio"><span aria-hidden="true">&lt;00&gt;</span> Badis Dadoush</a>
+      <div class="nav-links">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </nav>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="contenido">
+    <section id="inicio" class="wrap hero" aria-labelledby="nombre">
+      <div class="intro">
+        <p class="eyebrow"><span class="dot"></span> Busco prácticas de DAM · Valencia</p>
+        <h1 id="nombre">Badis<br><span>Dadoush</span></h1>
+        <p class="lead">Soy estudiante de 2.º de DAM. Desarrollo aplicaciones móviles y exploro el backend, la automatización y la inteligencia artificial.</p>
+        <div class="actions">
+          <a class="button primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a>
+          <a class="button" href="https://www.linkedin.com/in/badis-dadoush-12150a2a6/">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="assets/senor-00.webp" width="1000" height="1000" alt="El Señor 00, robot con traje y una pantalla con el número 00, tecleando en su portátil">
+        <figcaption>El Señor 00 · Mi avatar</figcaption>
+      </figure>
+    </section>
+
+    <section id="proyectos" class="wrap section" aria-labelledby="titulo-proyectos">
+      <h2 id="titulo-proyectos">Proyectos</h2>
+      <article class="card featured" data-reveal>
+        <div class="card-copy">
+          <p class="eyebrow">Godot · GDScript</p>
+          <h3>Proyecto EREBO</h3>
+          <p>Videojuego 2D con vista cenital ambientado en un laboratorio subterráneo. He trabajado en el movimiento del jugador, la detección y persecución del enemigo y las interacciones que permiten cambiar de escena.</p>
+        </div>
+        <img src="assets/erebo.webp" loading="lazy" width="563" height="1000" alt="Ilustración del Señor 00 programando el Proyecto EREBO">
+      </article>
+      <div class="projects">
+        <article class="card card-copy" data-reveal>
+          <p class="eyebrow">Android · Kotlin · XML</p>
+          <h3>Click Fast!</h3>
+          <p>Juego de reflejos para Android. El jugador tiene diez segundos para pulsar botones y competir por un puesto en el ranking de las cinco mejores puntuaciones.</p>
+        </article>
+        <article class="card card-copy" data-reveal>
+          <p class="eyebrow">Android · Kotlin · XML</p>
+          <h3>TunningGarage</h3>
+          <p>Configurador de coches que permite cambiar el color, elegir llantas y activar un escape. La interfaz actualiza la imagen del coche al elegir el color.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="wrap section about" aria-labelledby="titulo-sobre-mi">
+      <div data-reveal>
+        <h2 id="titulo-sobre-mi">Sobre mí</h2>
+        <p>Estudio Desarrollo de Aplicaciones Multiplataforma en Valencia. Me interesa entender cómo se conectan una interfaz, la lógica de la aplicación y sus datos. Busco un equipo donde aplicar lo aprendido y adquirir experiencia en proyectos reales.</p>
+      </div>
+      <div data-reveal>
+        <h3>Tecnologías</h3>
+        <ul class="tags">
+          <li>Java</li><li>Kotlin</li><li>Python</li><li>Dart</li><li>Flutter</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>MySQL</li><li>Godot</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacto" class="wrap section" aria-labelledby="titulo-contacto">
+      <div class="contact card" data-reveal>
+        <div>
+          <h2 id="titulo-contacto">Hablemos</h2>
+          <p>Si tu equipo incorpora estudiantes en prácticas, puedes escribirme por LinkedIn.</p>
+        </div>
+        <a class="button primary" href="https://www.linkedin.com/in/badis-dadoush-12150a2a6/">Conectar en LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Badis Dadoush</span>
+    <a href="#inicio">Volver arriba ↑</a>
+  </footer>
+</body>
+</html>
